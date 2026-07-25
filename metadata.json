@@ -1,0 +1,6 @@
+{
+  "name": "Ksegs Prints",
+  "description": "Print, Learn, Create, Grow - Modern printing, academic support, scholarship info & digital solutions platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
